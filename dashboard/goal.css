@@ -1,0 +1,23 @@
+/* Parts this page adds to the shared kit. */
+.guess{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:1.25rem 2.5rem;align-items:center}
+.guess .ask{margin:.6rem 0 .4rem;color:var(--ink-soft)}
+.guess output{font-weight:600;min-width:6.5rem}
+.guess .answer{min-height:3.6rem;margin-top:.75rem;color:var(--ink-soft)}
+.guess .answer b{color:var(--ink)}
+.marks svg{display:block;width:100%;height:auto;fill:#3d3357}
+.marks .on{fill:var(--accent)}
+.marks .truth{fill:var(--c2)}
+.pickers{display:flex;flex-wrap:wrap;gap:.9rem 2rem;margin-bottom:1rem}
+.pickers .field{min-width:0;max-width:100%}
+.pickers select{min-width:0;width:18rem;max-width:100%}
+.says b{color:var(--ink)}
+.says span{display:block}
+.two h3{font-size:1.1rem;margin-bottom:.6rem}
+h2+.panel{margin-top:.9rem}
+.pick{margin-bottom:1rem}
+.pick select{min-width:0;width:22rem;max-width:100%}
+.says{color:var(--ink-soft);margin:0 0 1rem;min-height:3.4rem;max-width:90ch}
+.says.short{min-height:1.7rem}
+.tools{display:flex;flex-wrap:wrap;gap:.75rem 2rem;margin-bottom:1.1rem}
+.columns .bars{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:2rem}
+@media (max-width:820px){.guess{grid-template-columns:minmax(0,1fr)}.guess .answer{min-height:5.2rem}.says{min-height:6.8rem}.says.short{min-height:5.2rem}.columns .bars{grid-template-columns:minmax(0,1fr)}}

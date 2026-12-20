@@ -1,0 +1,19 @@
+{
+  "countries": 201,
+  "missing": 16,
+  "oldest": 2007,
+  "newest": 2024,
+  "high": 1.5,
+  "low": 0.4,
+  "times": 4,
+  "link": 0.84,
+  "link_n": 197,
+  "food_low": 57,
+  "food_high": 31,
+  "kenya": 0.18,
+  "uganda": 0.62,
+  "kenya_left": 32,
+  "left_n": 80,
+  "left_third": 29,
+  "odd": "Venezuela, RB"
+}

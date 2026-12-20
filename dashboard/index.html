@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SDG 12: Who throws away the most, rich countries or poor ones?</title>
+<meta name="description" content="Rubbish per person, what it is made of and how much is never collected, with World Bank data.">
+<meta name="theme-color" content="#0e0b16">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="kit.css">
+<link rel="stylesheet" href="goal.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main">
+<header class="wrap">
+  <h1 style="max-width:24ch">Who throws away the most, rich countries or poor ones?</h1>
+  <p class="finding">Rich ones, per person. <b>The typical high-income country makes 1.5 kg of rubbish per person a day, about 4 times the 0.4 kg in the typical low-income country</b>.</p>
+  <p class="goal">Sustainable Development Goal 12, Responsible Consumption and Production. By Clarence Karanja.</p>
+  <noscript><p class="note">The charts need JavaScript. The same figures are in the results folder of this project.</p></noscript>
+</header>
+
+<section class="wrap" aria-labelledby="h-guess">
+  <div class="panel guess">
+    <div>
+      <h2 id="h-guess">Guess first</h2>
+      <p class="ask"><label for="guess">Picture 100 bags of rubbish in Kenya. How many are never collected?</label></p>
+      <input type="range" id="guess" min="0" max="100" step="1" value="15">
+      <div class="field"><output id="guess-out" for="guess">15 of 100</output><button type="button" class="main" id="check">Check my guess</button></div>
+    </div>
+    <div>
+      <div class="marks" id="plot"></div>
+      <p class="answer" id="answer" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="h-map">
+  <h2 id="h-map">Income and rubbish</h2>
+  <p class="lead">In 197 countries and territories, people in richer places usually throw away more.</p>
+  <div class="panel">
+    <div class="field pick"><label for="country">Country</label><select id="country"></select></div>
+    <div id="scatter"></div>
+    <p class="note">Both scales grow by multiples, so each step up is several times more. Figures are for different years, from 2007 to 2024.</p>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="h-groups">
+  <h2 id="h-groups">From poor to rich</h2>
+  <p class="lead">Rubbish per person a day in the typical country of each income group.</p>
+  <div class="panel">
+    <div id="groups"></div>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="h-mix">
+  <h2 id="h-mix">What is in the bin?</h2>
+  <p class="lead">Food is a bigger part of the bin in poorer countries. In the typical low-income country it is 57% by weight, against 31% in the typical high-income country.</p>
+  <div class="panel">
+    <div class="pickers">
+      <div class="field"><label for="first">First country</label><select id="first"></select></div>
+      <div class="field"><label for="second">Second country</label><select id="second"></select></div>
+    </div>
+    <div id="mix"></div>
+    <p class="note">Share of rubbish by weight. Garden waste, wood, rubber and other materials are in "Everything else", and so is anything a country does not list.</p>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="h-left">
+  <h2 id="h-left">Rubbish that nobody collects</h2>
+  <p class="lead">Of 80 countries with a figure, 29 leave at least a third of their rubbish uncollected.</p>
+  <div class="panel">
+    <div class="field pick"><label for="region">Region</label><select id="region"></select></div>
+    <div class="columns" id="left"></div>
+    <p class="note">Share of rubbish by weight that is never collected.</p>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="h-src">
+  <h2 id="h-src">Sources and limits</h2>
+  <div class="src">
+    <ul>
+      <li>World Bank, What a Waste 3.0, country dataset, March 2026. Suggested citation: Cook, Ed, Ionkova, Kremena, Bhada-Tata, Perinaz, Yadav, Sonakshi, and Van Woerden, Frank. 2026. What a Waste 3.0: Global Snapshot of Solid Waste Management Toward Circularity until 2050. Country dataset (Excel). Washington, DC: World Bank Group.</li>
+      <li id="dates"></li>
+      <li>Licence: CC BY 4.0.</li>
+    </ul>
+    <ul>
+      <li>Countries measure rubbish in different ways. Some estimate what homes throw away, and others weigh only what arrives at a dump. Very low figures may simply be rubbish that was not counted.</li>
+      <li>Compare groups of countries rather than neighbours. Kenya's figure is 0.18 kg and Uganda's is 0.62 kg, and a gap that wide may come from how each was measured.</li>
+      <li>Some small islands have high figures partly because visitors' rubbish is divided among few residents.</li>
+      <li>The figures cover rubbish from homes, shops and offices. Building, farm and factory waste is left out.</li>
+      <li>16 countries and territories have no figure and are left out. The source file shows some of them as zero.</li>
+      <li>The World Bank publishes its own projections to 2050. This page does not repeat them, because one figure for each country is not enough to test a forecast.</li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">Data: World Bank, What a Waste 3.0. Method, code and full tables: <a href="https://github.com/ClarenceKaranja/SDG12-Waste-Generation-and-Income-Analysis">project repository</a>.</div></footer>
+<script src="kit.js"></script>
+<script src="data.js"></script>
+<script src="goal.js"></script>
+</body>
+</html>
